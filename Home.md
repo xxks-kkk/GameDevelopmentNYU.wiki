@@ -27,3 +27,4 @@ Demo: [Text Adventure](https://dl.dropboxusercontent.com/u/12912630/gamedevelopm
 * First, read Liz England's "The Door Problem" -- http://www.lizengland.com/blog/2014/04/the-door-problem/ -- are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you? etc.
 * Define "game development"! what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why? How is game development different from game design? (address all of these questions in one lucid (150+ word) journal entry ON YOUR PERSONAL WIKI PAGE!... )
 
+Demo: [LandScape](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/hw1/version2/Builds.html )
