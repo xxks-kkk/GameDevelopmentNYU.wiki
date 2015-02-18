@@ -1,6 +1,28 @@
 All the journal response see right under Jerry's Journal
 All the demo links are shown under each week.
 
+# WEEK 3
+### Maya notes:
+* BEFORE DOING ANYTHING ELSE, turn on "Backface Culling" (in the Maya camera pane's menu bar under "Shading")
+* BEFORE GOING BACK INTO UNITY FROM MAYA, "Edit > Delete by Type > History" and "Modify > Freeze Transforms"
+
+### JOURNAL: 
+- read 10PRINT ch. 15
+- the text argues that a Commodore 64 emulator has certain limitations vs. an actual Commodore 64 machine... what are those limitations? are they based in hardware or software?
+- is the 10PRINT variant in figure 15.5 a better or a worse version of 10PRINT? why?
+- what is the point of the "random sound" section at the end of the chapter? 
+
+### DEVELOP: "treasure hunt"
+* make a SIMPLE top-down "2.5D" game where we control a spaceship exploring a landscape... for your spaceship controller, finish the code we started in-class: https://github.com/radiatoryang/nyu_studio_spring2015/blob/master/week03/Assets/Richard.cs
+* give us clues as to where the treasure is; display these clues as UI Text elements on the screen
+* based on distance (use something like "if ( Vector3.Distance(x,y) < z )..."), change the text hint on the screen... for more info, see http://docs.unity3d.com/ScriptReference/Vector3.Distance.html
+* when we are close enough to the treasure, let us press SPACEBAR to activate the treasure and win the game
+* in Unity, use the Terrain Tool with custom textures from cgtextures.com; you should probably download "Tiled" textures, and import them by putting the .JPG somewhere in your Assets folder
+* in Maya, make at least 4 models: a UFO player model, a treasure, 2 landmarks (e.g. a mountain? statue?)
+* in SourceTree, commit and push the completed project folder to GitHub, and LINK TO THE GITHUB REPO PAGE!!!
+
+Demo: [Treasure Hunt](https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW3/Builds.html)
+
 # WEEK 2
 ### HOMEWORK: "text adventure"
 * complete the code worksheets; if you are a code wizard, that's great -- these worksheets should be really easy for you then! you can do these with a partner, but if you do, make sure you understand all the answers and don't just fill them in without thinking, or else you're just wasting your tuition and my time
