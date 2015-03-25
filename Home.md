@@ -33,7 +33,7 @@ a) sketch the world on paper, explain the critical path to someone
 b) begin blocking-out the world in Unity
 c) test your game!!! export to web player once!
 
-Demo: 
+Demo: [Midterm explosion] (https://dl.dropboxusercontent.com/u/12912630/gamedevelopmentnyu/HW5/Builds.html) | [GitHub] (https://github.com/xxks-kkk/GameDevelopmentNYU/tree/master/HW5)
 
 # WEEK 4
 ### JOURNAL: read 10PRINT ch. 25 REM PORTS TO OTHER PLATFORMS
