@@ -2,8 +2,6 @@ All the journal response see right under Jerry's Journal
 All the demo links are shown under each week.
 
 # WEEK 5/6/7: MIDTERM PROJECT
-- NO CLASS NEXT WEEK, Robert is away at GDC
-
 ### DEVELOP
 - prototype your midterm project, upload a webplayer by TUESDAY 3/3
 - don't forget to link to your project's github repository
